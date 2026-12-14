@@ -14,3 +14,4 @@ Reproduce: conda activate cspc && snakemake --cores 1
 
 ## Snakemake B7
 1. -n dry-run 2. rm -rf data results && --cores 1 rebuilds 3. re-run nothing to do 4. session_a rerun only.
+- **A6 5-split & Bonus A:** KNN(7) accuracies across `random_state` 0..4 are `[0.801, 0.8507, 0.8209, 0.8358, 0.806]` (spread `0.0497`). Bonus A linear test R2: `log(age)` = `0.8037`, `log(age) + w/b` = `0.8064` (8 features vs polynomial deg 3 `0.8813` with 164 features; domain features capture most of the gain far more compactly).

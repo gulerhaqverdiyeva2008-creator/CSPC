@@ -18,8 +18,8 @@ for k in [1, 3, 5, 7, 15, 25, 51, 101]:
     m = make_pipeline(StandardScaler(), KNeighborsClassifier(n_neighbors=k)).fit(X_tr, y_tr)
     print(f"  k={k:3d}: train={m.score(X_tr, y_tr):.4f}, test={m.score(X_te, y_te):.4f}")
 
-knn = make_pipeline(StandardScaler(), KNeighborsClassifier(n_neighbors=9)).fit(X_tr, y_tr)
-knn_raw = KNeighborsClassifier(n_neighbors=9).fit(X_tr, y_tr)
+knn = make_pipeline(StandardScaler(), KNeighborsClassifier(n_neighbors=7)).fit(X_tr, y_tr)
+knn_raw = KNeighborsClassifier(n_neighbors=7).fit(X_tr, y_tr)
 print(f"KNN K=7 scaled={knn.score(X_te, y_te):.4f}, raw={knn_raw.score(X_te, y_te):.4f}")
 
 print("Tree sweep:")
