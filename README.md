@@ -26,4 +26,9 @@ conda activate cspc
 
 **Conclusion:**
 - The NumPy version is much faster than the pure-Python loop.
-- The tests confirm that the simulation starts with the correct number of atoms, rejects negative decay rates, and follows the analytical decay law on average.s
+- The tests confirm that the simulation starts with the correct number of atoms, rejects negative decay rates, and follows the analytical decay law on average.
+
+## PW2 --- Lab A
+- **Mean acceleration:** `-8.5797 m/s²` (difference from `-9.81 m/s²`: `1.2303 m/s²`)
+- **Acceleration standard deviation:** `28.7161 m/s²` — acceleration is much noisier than position because applying numerical differentiation twice amplifies small measurement fluctuations between adjacent time steps.
+- **Maximum recovered position error:** `0.7846 m` — integrating acceleration twice with `cumulative_trapezoid` suppresses random noise and accurately reconstructs the original trajectory (`PW2/Lab A/motion.png`).
