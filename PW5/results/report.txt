@@ -1,0 +1,5 @@
+Closest event: seismogram_B
+Strongest earthquake: seismogram_A
+
+seismogram_A: tP=108.42 s, tS=144.08 s, R=306.1 km, PGV=1.5105 cm/s, M=6.66
+seismogram_B: tP=84.25 s, tS=102.43 s, R=156.1 km, PGV=0.5711 cm/s, M=5.36
